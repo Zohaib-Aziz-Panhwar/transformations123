@@ -471,4 +471,6 @@ body.landing {
 .landing .lp-btn-package svg { width: clamp(28px, 3vw, 40px); flex: none; transition: transform .25s; }
 .landing .lp-btn-package:hover { transform: translateY(-3px); filter: brightness(1.06); }
 .landing .lp-btn-package:hover svg { transform: translateX(6px); }
+/* SES package button spans the full width of the four buttons above it */
+.landing-ses .lp-btn-package { max-width: 1480px; }
 @media (max-width: 860px) { .landing .lp-btn-package { text-align: center; font-size: 1rem; gap: 12px; } }
