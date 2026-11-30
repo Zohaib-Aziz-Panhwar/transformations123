@@ -11,6 +11,12 @@ const audiences = [
   { to: '/corporate', img: 'corporate-executives.jpg', alt: 'Corporate executives', lines: ['CORPORATE', 'EXECUTIVES'] },
 ];
 
+const videos = [
+  { id: '4i3IcxrIUc4', title: 'Welcome to Transformations123' },
+  { id: '0TKXbBzp6ZI', title: 'Why Career Strategy Comes Before AI' },
+  { id: 'lCQwb27IkQw', title: 'What It’s Like to Work With Me' },
+];
+
 
 export default function Home() {
   return (
@@ -56,6 +62,28 @@ export default function Home() {
             document &mdash; it is a clear strategy that positions your experience for the
             opportunities you actually want.
           </p>
+        </div>
+      </section>
+
+      {/* ===== VIDEOS ===== */}
+      <section className="home-videos">
+        <div className="container">
+          <div className="hv-grid">
+            {videos.map((v, i) => (
+              <div className="hv-item" key={v.id} data-reveal style={{ transitionDelay: `${i * 90}ms` }}>
+                <h3 className="hv-title">{v.title}</h3>
+                <div className="hv-frame">
+                  <iframe
+                    src={`https://www.youtube-nocookie.com/embed/${v.id}`}
+                    title={v.title}
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                  ></iframe>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
