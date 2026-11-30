@@ -396,6 +396,7 @@ body.landing {
   .landing .lp-btn-blue { min-height: clamp(78px, 7vw, 112px); font-size: clamp(1.05rem, 1.7vw, 1.65rem); border-radius: 10px; }
   .landing-gov .lp-btn-row { max-width: 1200px; }
   .landing-ses .lp-btn-row { max-width: 1480px; }
+  .landing-ses .lp-btn-blue { min-height: clamp(118px, 10vw, 168px); font-size: clamp(1.1rem, 1.8vw, 1.72rem); }
   .lp-btn-row { max-width: 1300px; }
   .lp-card { min-height: clamp(112px, 12vw, 140px); }
   .lp-cta { min-height: clamp(80px, 8vw, 110px); font-size: clamp(1.2rem, 2.2vw, 2rem); }
