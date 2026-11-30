@@ -2607,7 +2607,7 @@ html { scroll-padding-top: 110px; }
   background: var(--orange);
   clip-path: polygon(0 100%, 100% 0, 100% 100%, 0 100%);
 }
-.ebk-hero-inner { position: relative; z-index: 2; max-width: 1200px; }
+.ebk-hero-inner { position: relative; z-index: 2; max-width: 1440px; }
 .ebk-eyebrow {
   font-family: var(--font-display); font-weight: 600; letter-spacing: .2em;
   color: var(--orange-hi); font-size: .9rem; text-transform: uppercase; margin-bottom: 18px;
@@ -2629,8 +2629,8 @@ html { scroll-padding-top: 110px; }
 
 .ebk-offer { background: var(--white); padding: clamp(50px, 7vw, 96px) 0; }
 .ebk-offer-inner {
-  max-width: 1200px; display: grid; grid-template-columns: minmax(260px, 380px) 1fr;
-  gap: clamp(28px, 4vw, 64px); align-items: center;
+  max-width: 1440px; display: grid; grid-template-columns: minmax(300px, 420px) 1fr;
+  gap: clamp(40px, 5vw, 96px); align-items: center;
 }
 .ebk-cover { margin: 0; }
 .ebk-cover img {
@@ -2643,7 +2643,7 @@ html { scroll-padding-top: 110px; }
   font-size: clamp(1.9rem, 3.6vw, 3rem); line-height: 1.08; text-transform: none;
 }
 .ebk-offer-copy {
-  font-family: var(--font-body); color: var(--body); font-size: 1.08rem; line-height: 1.6; margin-top: 18px; max-width: 44ch;
+  font-family: var(--font-body); color: var(--body); font-size: 1.1rem; line-height: 1.6; margin-top: 18px; max-width: 54ch;
 }
 .ebk-checks { list-style: none; margin: 26px 0 30px; padding: 0; display: grid; gap: 16px; }
 .ebk-checks li {
@@ -2660,7 +2660,8 @@ html { scroll-padding-top: 110px; }
 
 .ebk-help { background: var(--light); padding: clamp(44px, 6vw, 80px) 0; }
 .ebk-help-inner {
-  max-width: 1200px; display: flex; align-items: center; gap: clamp(22px, 4vw, 48px);
+  max-width: 1040px; display: flex; align-items: center; justify-content: center;
+  gap: clamp(22px, 4vw, 48px);
 }
 .ebk-help-icon {
   flex: 0 0 auto; width: 92px; height: 92px; border-radius: 50%;
