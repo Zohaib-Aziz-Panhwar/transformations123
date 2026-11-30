@@ -2638,9 +2638,8 @@ html { scroll-padding-top: 110px; }
 }
 .ebk-cover { margin: 0; }
 .ebk-cover img {
-  width: 100%; height: auto; border-radius: 6px; display: block;
-  box-shadow: 0 30px 60px -24px rgba(0,14,33,.55), 0 10px 22px -12px rgba(0,14,33,.4);
-  transform: perspective(1400px) rotateY(-9deg); transform-origin: left center;
+  width: 100%; height: auto; border-radius: 4px; display: block;
+  box-shadow: 0 24px 50px -22px rgba(0,14,33,.5), 0 8px 18px -10px rgba(0,14,33,.35);
 }
 .ebk-offer-text h2 {
   font-family: var(--font-display); font-weight: 700; color: var(--navy-text);
