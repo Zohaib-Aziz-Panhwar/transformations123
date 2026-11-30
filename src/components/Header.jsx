@@ -9,12 +9,16 @@ const links = [
   { to: '/services', label: 'SERVICES' },
   { to: '/blog', label: 'BLOG' },
   { to: resourcePaths.resumesLibrary, label: 'RESUMES LIBRARY' },
-  // The two sample pages now sit under one menu.
-  { label: 'RESUME SAMPLES', children: [
+  // Resume samples and free workbooks sit under one "Free Resources" menu.
+  { label: 'FREE RESOURCES', children: [
+    { heading: 'Resume Samples' },
     { to: resourcePaths.sesSamples, label: 'SES Resume Samples' },
     { to: resourcePaths.militarySamples, label: 'Military Transition Resume Samples' },
     { to: resourcePaths.governmentSamples, label: 'Government-to-Private-Sector Resume Samples' },
     { to: resourcePaths.corporateSamples, label: 'Corporate Executive Resume Samples' },
+    { heading: 'E-Books' },
+    { to: resourcePaths.sesWorkbook, label: 'Are You Ready for the SES? (Workbook)' },
+    { to: resourcePaths.federalWorkbook, label: 'Federal to Contractor Workbook' },
   ] },
   // Amy keeps her reviews on Upwork, so this one leaves the site.
   { href: social.upwork, label: 'TESTIMONIALS' },
@@ -71,9 +75,11 @@ export default function Header() {
                   </button>
                   <ul className="nav-sub">
                     {l.children.map(c => (
-                      <li key={c.label}>
-                        <NavLink to={c.to} className={({ isActive }) => (isActive ? 'is-active' : undefined)} onClick={close}>{c.label}</NavLink>
-                      </li>
+                      c.heading
+                        ? <li key={c.heading} className="nav-sub-head">{c.heading}</li>
+                        : <li key={c.label}>
+                            <NavLink to={c.to} className={({ isActive }) => (isActive ? 'is-active' : undefined)} onClick={close}>{c.label}</NavLink>
+                          </li>
                     ))}
                   </ul>
                 </li>

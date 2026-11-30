@@ -16,6 +16,7 @@ export default function Government() {
     <div className="lp-btn-row">
       <Link className="lp-btn-blue" to="/government-strategy"><Lines items={['GOVERNMENT', 'CAREER STRATEGY']} /></Link>
       <Link className="lp-btn-blue" to={resourcePaths.governmentSamples}><Lines items={['GOVERNMENT', 'RESUME SAMPLES']} /></Link>
+      <Link className="lp-btn-blue" to={resourcePaths.federalWorkbook}><Lines items={['FREE FEDERAL-TO-', 'CONTRACTOR WORKBOOK']} /></Link>
     </div>
   );
 
