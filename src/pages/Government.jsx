@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import LandingShell, { Arrow, Lines } from '../components/LandingShell.jsx';
-import EbookOffer from '../components/EbookOffer.jsx';
+import EbookContent from '../components/EbookContent.jsx';
 import { ebooks } from '../data/ebooks.js';
 import { resourcePaths, APPLY_PATH } from '../data/content.js';
 const A = import.meta.env.BASE_URL;
@@ -31,7 +31,7 @@ export default function Government() {
 
       <div className="lp-line" aria-hidden="true"></div>
 
-      <EbookOffer book={ebooks.federal} showEyebrow />
+      <EbookContent book={ebooks.federal} embedded />
 
       <div className="lp-line" aria-hidden="true"></div>
 

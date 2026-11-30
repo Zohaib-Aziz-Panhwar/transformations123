@@ -2612,10 +2612,10 @@ html { scroll-padding-top: 110px; }
   font-family: var(--font-display); font-weight: 600; letter-spacing: .2em;
   color: var(--orange-hi); font-size: .9rem; text-transform: uppercase; margin-bottom: 18px;
 }
-.ebk-hero h1 {
+.ebk-hero h1, .ebk-hero .ebk-title {
   font-family: var(--font-display); font-weight: 700; color: #fff;
   font-size: clamp(2.4rem, 5.2vw, 4.4rem); line-height: 1.04; letter-spacing: .005em;
-  max-width: 15ch;
+  max-width: 15ch; text-transform: none; margin: 0;
 }
 .ebk-sub {
   font-family: var(--font-body); font-weight: 600; font-style: italic;
