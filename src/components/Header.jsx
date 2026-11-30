@@ -8,17 +8,19 @@ const links = [
   { to: '/about', label: 'ABOUT AMY' },
   { to: '/services', label: 'SERVICES' },
   { to: '/blog', label: 'BLOG' },
-  { to: resourcePaths.resumesLibrary, label: 'RESUMES LIBRARY' },
-  // Resume samples and free workbooks sit under one "Free Resources" menu.
+  // The resumes library and the free workbooks sit under "Free Resources".
   { label: 'FREE RESOURCES', children: [
-    { heading: 'Resume Samples' },
+    { to: resourcePaths.resumesLibrary, label: 'Resumes Library' },
+    { heading: 'E-Books' },
+    { to: resourcePaths.sesWorkbook, label: 'Are You Ready for the SES? (Workbook)' },
+    { to: resourcePaths.federalWorkbook, label: 'Federal to Contractor Workbook' },
+  ] },
+  // The resume sample galleries keep their own menu.
+  { label: 'RESUME SAMPLES', children: [
     { to: resourcePaths.sesSamples, label: 'SES Resume Samples' },
     { to: resourcePaths.militarySamples, label: 'Military Transition Resume Samples' },
     { to: resourcePaths.governmentSamples, label: 'Government-to-Private-Sector Resume Samples' },
     { to: resourcePaths.corporateSamples, label: 'Corporate Executive Resume Samples' },
-    { heading: 'E-Books' },
-    { to: resourcePaths.sesWorkbook, label: 'Are You Ready for the SES? (Workbook)' },
-    { to: resourcePaths.federalWorkbook, label: 'Federal to Contractor Workbook' },
   ] },
   // Amy keeps her reviews on Upwork, so this one leaves the site.
   { href: social.upwork, label: 'TESTIMONIALS' },
@@ -26,19 +28,20 @@ const links = [
 
 export default function Header() {
   const [open, setOpen] = useState(false);
-  const [sub, setSub] = useState(false);
-  const subRef = useRef(null);
-  const close = () => { setOpen(false); setSub(false); };
+  // Which dropdown is open (by label), or null. Supports several menus.
+  const [openSub, setOpenSub] = useState(null);
+  const navRef = useRef(null);
+  const close = () => { setOpen(false); setOpenSub(null); };
 
-  // Click away from the open dropdown closes it.
+  // Click away from any open dropdown closes it.
   useEffect(() => {
-    if (!sub) return;
+    if (!openSub) return;
     const onDoc = (e) => {
-      if (subRef.current && !subRef.current.contains(e.target)) setSub(false);
+      if (navRef.current && !navRef.current.contains(e.target)) setOpenSub(null);
     };
     document.addEventListener('mousedown', onDoc);
     return () => document.removeEventListener('mousedown', onDoc);
-  }, [sub]);
+  }, [openSub]);
 
   return (
     <header className="site-header">
@@ -57,16 +60,16 @@ export default function Header() {
           <span></span><span></span><span></span>
         </button>
 
-        <nav className={'main-nav' + (open ? ' is-open' : '')}>
+        <nav className={'main-nav' + (open ? ' is-open' : '')} ref={navRef}>
           <ul>
             {links.map(l => (
               l.children ? (
-                <li key={l.label} ref={subRef} className={'has-sub' + (sub ? ' is-open' : '')}>
+                <li key={l.label} className={'has-sub' + (openSub === l.label ? ' is-open' : '')}>
                   <button
                     type="button"
                     className="nav-sub-toggle"
-                    aria-expanded={sub}
-                    onClick={() => setSub(s => !s)}
+                    aria-expanded={openSub === l.label}
+                    onClick={() => setOpenSub(s => (s === l.label ? null : l.label))}
                   >
                     {l.label}
                     <svg className="nav-caret" viewBox="0 0 10 6" aria-hidden="true">
