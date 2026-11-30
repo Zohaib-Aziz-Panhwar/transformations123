@@ -2607,7 +2607,7 @@ html { scroll-padding-top: 110px; }
   background: var(--orange);
   clip-path: polygon(0 100%, 100% 0, 100% 100%, 0 100%);
 }
-.ebk-hero-inner { position: relative; z-index: 2; max-width: 1180px; }
+.ebk-hero-inner { position: relative; z-index: 2; max-width: 1200px; }
 .ebk-eyebrow {
   font-family: var(--font-display); font-weight: 600; letter-spacing: .2em;
   color: var(--orange-hi); font-size: .9rem; text-transform: uppercase; margin-bottom: 18px;
@@ -2629,8 +2629,8 @@ html { scroll-padding-top: 110px; }
 
 .ebk-offer { background: var(--white); padding: clamp(50px, 7vw, 96px) 0; }
 .ebk-offer-inner {
-  max-width: 1120px; display: grid; grid-template-columns: minmax(240px, 360px) 1fr;
-  gap: clamp(32px, 6vw, 84px); align-items: center;
+  max-width: 1200px; display: grid; grid-template-columns: minmax(260px, 380px) 1fr;
+  gap: clamp(28px, 4vw, 64px); align-items: center;
 }
 .ebk-cover { margin: 0; }
 .ebk-cover img {
@@ -2660,7 +2660,7 @@ html { scroll-padding-top: 110px; }
 
 .ebk-help { background: var(--light); padding: clamp(44px, 6vw, 80px) 0; }
 .ebk-help-inner {
-  max-width: 1020px; display: flex; align-items: center; gap: clamp(22px, 4vw, 48px);
+  max-width: 1200px; display: flex; align-items: center; gap: clamp(22px, 4vw, 48px);
 }
 .ebk-help-icon {
   flex: 0 0 auto; width: 92px; height: 92px; border-radius: 50%;
