@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import Layout from '../components/Layout.jsx';
+import EbookOffer from '../components/EbookOffer.jsx';
 
 const A = import.meta.env.BASE_URL;
 
@@ -23,32 +24,7 @@ export default function EbookLanding({ book }) {
         </div>
       </section>
 
-      <section className="ebk-offer">
-        <div className="ebk-offer-inner container">
-          <figure className="ebk-cover">
-            <img src={`${A}${book.cover}`} alt={book.coverAlt} />
-          </figure>
-          <div className="ebk-offer-text">
-            <h2>{book.offerTitle}</h2>
-            {book.offerText && <p className="ebk-offer-copy">{book.offerText}</p>}
-            {book.checks && (
-              <ul className="ebk-checks">
-                {book.checks.map((c) => (
-                  <li key={c}>
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6L9 17l-5-5" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" /></svg>
-                    {c}
-                  </li>
-                ))}
-              </ul>
-            )}
-            <a className="btn btn-orange ebk-download" href={`${A}${book.downloadFile}`} download>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>
-              {book.downloadLabel}
-            </a>
-            {book.note && <p className="ebk-note">{book.note}</p>}
-          </div>
-        </div>
-      </section>
+      <EbookOffer book={book} />
 
       <section className="ebk-help">
         <div className="ebk-help-inner container">

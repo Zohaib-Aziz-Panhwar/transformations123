@@ -2628,6 +2628,10 @@ html { scroll-padding-top: 110px; }
 }
 
 .ebk-offer { background: var(--white); padding: clamp(50px, 7vw, 96px) 0; }
+.ebk-offer-eyebrow {
+  font-family: var(--font-display); font-weight: 600; letter-spacing: .2em;
+  color: var(--orange-text); font-size: .9rem; text-transform: uppercase; margin: 0 0 14px;
+}
 .ebk-offer-inner {
   max-width: 1440px; display: grid; grid-template-columns: minmax(300px, 420px) 1fr;
   gap: clamp(40px, 5vw, 96px); align-items: center;

@@ -1,5 +1,7 @@
 import { Link } from 'react-router-dom';
 import LandingShell, { Lines } from '../components/LandingShell.jsx';
+import EbookOffer from '../components/EbookOffer.jsx';
+import { ebooks } from '../data/ebooks.js';
 import { OPM_PDF, resourcePaths, APPLY_PATH } from '../data/content.js';
 const A = import.meta.env.BASE_URL;
 
@@ -33,6 +35,10 @@ export default function Ses() {
         <div className="lp-divider" aria-hidden="true"></div>
         <h2 className="lp-big" data-reveal>TWO PAGES.<br /><span className="o">FIVE NEW ECQs.</span><br />ONE EXECUTIVE STORY.</h2>
       </section>
+
+      <div className="lp-line" aria-hidden="true"></div>
+
+      <EbookOffer book={ebooks.ses} showEyebrow />
 
       <div className="lp-line" aria-hidden="true"></div>
 
