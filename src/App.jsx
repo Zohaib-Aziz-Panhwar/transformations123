@@ -20,8 +20,6 @@ import Book from './pages/Book.jsx';
 import Booked from './pages/Booked.jsx';
 import { sesSampleGallery, militarySampleGallery, governmentSampleGallery, corporateSampleGallery } from './data/resources.js';
 import BlogPost from './pages/BlogPost.jsx';
-import EbookLanding from './pages/EbookLanding.jsx';
-import { ebooks } from './data/ebooks.js';
 import About from './pages/About.jsx';
 import Service from './pages/Service.jsx';
 import { hubs, samples } from './data/content.js';
@@ -50,8 +48,6 @@ export default function App() {
         <Route path="/military-transition-resume-samples" element={<ResumeGallery page={militarySampleGallery} />} />
         <Route path="/government-to-private-sector-resume-samples" element={<ResumeGallery page={governmentSampleGallery} />} />
         <Route path="/corporate-executive-resume-samples" element={<ResumeGallery page={corporateSampleGallery} />} />
-        <Route path="/ses-candidacy-workbook" element={<EbookLanding book={ebooks.ses} />} />
-        <Route path="/federal-to-contractor-workbook" element={<EbookLanding book={ebooks.federal} />} />
         <Route path="/resumes-library" element={<ResumesLibrary />} />
         {/* The placeholder pages these replace, kept so older links still land. */}
         <Route path="/military-samples" element={<Navigate to="/military-transition-resume-samples" replace />} />

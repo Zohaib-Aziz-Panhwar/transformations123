@@ -18,7 +18,6 @@ export default function Ses() {
       <a className="lp-btn-blue" href={OPM_PDF} target="_blank" rel="noopener noreferrer"><Lines items={['CURRENT OPM', 'SES GUIDANCE']} /></a>
       <Link className="lp-btn-blue" to={resourcePaths.sesSamples}><Lines items={['SES RESUME', 'AND ECQ SAMPLES']} /></Link>
       <Link className="lp-btn-blue" to="/ses-strategy"><Lines items={['EXPLORE SES', 'STRATEGY ARTICLES']} /></Link>
-      <Link className="lp-btn-blue" to={resourcePaths.sesWorkbook}><Lines items={['FREE SES', 'CANDIDACY WORKBOOK']} /></Link>
     </div>
     <Link className="lp-btn-package" to="/ses-package">
       VIEW COMPLETE SES APPLICATION PACKAGE
