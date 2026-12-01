@@ -474,3 +474,18 @@ body.landing {
 /* SES package button spans the full width of the four buttons above it */
 .landing-ses .lp-btn-package { max-width: 1480px; }
 @media (max-width: 860px) { .landing .lp-btn-package { text-align: center; font-size: 1rem; gap: 12px; } }
+
+/* ===== Landing-page video (single, centered, responsive 16:9) ===== */
+.lp-video { padding: clamp(40px, 6vw, 80px) 0; }
+.lp-video-head {
+  font-family: var(--font-display); font-weight: 700; color: #fff;
+  text-align: center; font-size: clamp(1.4rem, 3vw, 2.2rem);
+  margin: 0 0 clamp(22px, 3vw, 36px); text-transform: uppercase; letter-spacing: .01em;
+}
+.lp-video-frame {
+  max-width: 900px; margin: 0 auto; width: 100%;
+  aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden;
+  box-shadow: 0 30px 60px -24px rgba(0,0,0,.6), 0 10px 24px -12px rgba(0,0,0,.45);
+  background: #000;
+}
+.lp-video-frame iframe { width: 100%; height: 100%; border: 0; display: block; }

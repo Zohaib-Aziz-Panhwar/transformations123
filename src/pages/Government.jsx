@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import LandingShell, { Arrow, Lines } from '../components/LandingShell.jsx';
 import EbookOffer from '../components/EbookOffer.jsx';
+import LandingVideo from '../components/LandingVideo.jsx';
 import { ebooks } from '../data/ebooks.js';
 import { resourcePaths, APPLY_PATH } from '../data/content.js';
 const A = import.meta.env.BASE_URL;
@@ -28,6 +29,10 @@ export default function Government() {
         <div className="lp-divider" aria-hidden="true"></div>
         <h2 className="lp-big" data-reveal>STRATEGY TURNS<br /><span className="o">PUBLIC SERVICE</span><br />INTO WHAT&rsquo;S NEXT.</h2>
       </section>
+
+      <div className="lp-line" aria-hidden="true"></div>
+
+      <LandingVideo id="y7fxf8Gf40E" title="From Federal Leadership to Government Contracting" />
 
       <div className="lp-line" aria-hidden="true"></div>
 
