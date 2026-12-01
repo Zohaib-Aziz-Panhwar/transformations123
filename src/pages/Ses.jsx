@@ -1,8 +1,6 @@
 import { Link } from 'react-router-dom';
 import LandingShell, { Lines } from '../components/LandingShell.jsx';
-import EbookOffer from '../components/EbookOffer.jsx';
 import LandingVideo from '../components/LandingVideo.jsx';
-import { ebooks } from '../data/ebooks.js';
 import { OPM_PDF, resourcePaths, APPLY_PATH } from '../data/content.js';
 const A = import.meta.env.BASE_URL;
 
@@ -40,10 +38,6 @@ export default function Ses() {
       <div className="lp-line" aria-hidden="true"></div>
 
       <LandingVideo id="--cuhzXeCCI" title="Are You Ready for the SES?" />
-
-      <div className="lp-line" aria-hidden="true"></div>
-
-      <EbookOffer book={ebooks.ses} showEyebrow />
 
       <div className="lp-line" aria-hidden="true"></div>
 
