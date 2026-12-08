@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import LandingShell, { Arrow } from '../components/LandingShell.jsx';
+import LandingVideo from '../components/LandingVideo.jsx';
 import { APPLY_PATH, resourcePaths } from '../data/content.js';
 const A = import.meta.env.BASE_URL;
 
@@ -50,6 +51,10 @@ export default function Corporate() {
           ))}
         </div>
       </section>
+
+      <div className="lp-line lp-line-gap" aria-hidden="true"></div>
+
+      <LandingVideo id="eWcGkt5tLZo" title="Your Next Strategic Move" />
 
       <div className="lp-line lp-line-gap" aria-hidden="true"></div>
     </>
